@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">8S11__DMAD_252_Practica1_GESR</string>
+    <string name="titulo1">Manejo de parcelables</string>
+    <string name="lnombre">Ingrese su nombre</string>
+    <string name="ledad">Ingrese su edad</string>
+    <string name="lecorreo">Ingrese su correo</string>
+    <string name="lsexo">Ingrese su sexo</string>
+    <string name="hnombre">Aqui su nombre</string>
+    <string name="hedad">Aqui su edad</string>
+    <string name="hcorreo">Aqui su correo </string>
+    <string name="hsexo">Aqui su sexo</string>
+    <string name="p1btnenvia">Enviar informacion</string>
+    <string name="p2titulo">Despliegue de datos</string>
+    |    <string name="p2btntermina">Terminar aplicacion</string>
+
+
+</resources>
